@@ -8,6 +8,13 @@
     --primary-color-text-dark: #7A7777;
 }
 
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
 body {
     margin: 0;
     padding: 0;
@@ -43,6 +50,7 @@ body {
     border-radius: 10px;
     background-color: var(--primary-color-buttons);
     margin: 15px;
+    justify-self: end;
 }
 
 .line {
@@ -51,6 +59,39 @@ body {
     background-color: var(--primary-color-headlines);
     border-radius: 10px;
     margin: 7px 0;
+}
+
+.menu-panel {
+    position: absolute;
+    right: -264px;
+    top: 0;
+    width: 264px;
+    height: 519px;
+    background-color: var(--primary-color-buttons);
+    font-size: 32px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 32px;
+    box-sizing: border-box;
+    transition: right 1s ease-in-out;
+}
+
+.menu-panel ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-panel ul li {
+    margin-bottom: 32px;
+}
+
+.menu-panel ul li a {
+    color: var(--primary-color-text-dark);
+    text-decoration: none;
+}
+
+.menu-panel.active {
+    right: 0;
 }
 
 .logo-span {
